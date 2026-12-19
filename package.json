@@ -1,6 +1,8 @@
 {
-  "name": "yw7-ai-backend",
+  "name": "yw7-ai-search-backend",
   "version": "1.0.0",
+  "private": true,
+  "description": "Backend for YW7 AI Google Custom Search integration",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
